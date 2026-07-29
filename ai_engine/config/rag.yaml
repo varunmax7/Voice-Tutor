@@ -1,0 +1,54 @@
+# SRISHTI SHIKSHA — RAG workstream tunables (README §1.1 Phase 1.3)
+# EVERY threshold, model path, top-k, and namespace pattern lives here.
+# A literal number in a .py file outside the config loader is a defect (README §0.3).
+version: "1.0.0"
+
+vector_store:
+  provider: chroma            # chroma | pinecone
+  chroma:
+    path: "./ai_engine/data/chroma"
+    distance: cosine
+  pinecone:
+    index: srishti-shiksha
+    enabled: false            # offline profile: MUST stay false (README §0.6)
+
+embedder:
+  model_path: "./ai_engine/models/multilingual-e5-small-int8.onnx"
+  tokenizer_path: "./ai_engine/models/multilingual-e5-small/"
+  dim: 384
+  max_seq_len: 256
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  intra_op_num_threads: 2     # LLM needs the rest of the cores (README Phase 3.1)
+
+retrieval:
+  top_k: 12
+  top_n: 4
+  similarity_threshold: 0.50   # EDDS 13.3 — below this → fallback
+  max_context_chars: 1800
+
+rerank:
+  enabled: auto                # auto | on | off
+  model_path: "./ai_engine/models/bge-reranker-base-int8.onnx"
+  bypass_cpu_patterns: ["N100", "N95", "N5105", "Celeron", "Atom"]
+  bypass_if_cores_lt: 4
+
+router:
+  fasttext_model: "./ai_engine/data/router/router.ftz"
+  fasttext_confidence_min: 0.65
+  centroid_similarity_min: 0.45
+  min_query_chars: 3
+
+chunking:
+  target_tokens: 400
+  overlap_tokens: 80
+
+namespace:
+  pattern: "tg_g{grade}_{subject}"   # tg_g7_science
+
+context:
+  session_ttl_seconds: 1800
+  purge_interval_seconds: 300
+
+# Whole-call timeout for RAGService.resolve() (README Phase 8 non-negotiables).
+timeout_ms: 300

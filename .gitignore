@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Project data — must never be committed (README §1.1 Phase 1.2)
+ai_engine/data/chroma/
+ai_engine/data/router/*.ftz
+ai_engine/models/
+*.ftz
+*.onnx
+
+# Local secrets / env
+.env
+.env.local

@@ -1,0 +1,928 @@
+__label__general hello
+__label__general hii
+__label__general hi there
+__label__general hey
+__label__general hey there
+__label__general hey buddy
+__label__general good morning
+__label__general good morning teacher
+__label__general good afternoon
+__label__general good evening
+__label__general good night
+__label__general thanks
+__label__general thank you
+__label__general thank you very much
+__label__general thanks a lot
+__label__general thx
+__label__general ty
+__label__general bye
+__label__general goodbye
+__label__general see you later
+__label__general see you tomorrow
+__label__general take care
+__label__general have a nice day
+__label__general have a good day
+__label__general talk to you later
+__label__general namaste
+__label__general namaskar
+__label__general namaste friend
+__label__general dhanyavaad
+__label__general dhanyavad
+__label__general shukriya
+__label__general bahut shukriya
+__label__general alvida
+__label__general phir milenge
+__label__general vandanam
+__label__general vandanamulu
+__label__general dhanyavadam
+__label__general dhanyavaadam
+__label__general namaste teacher
+__label__general नमस्ते
+__label__general नमस्कार
+__label__general धन्यवाद
+__label__general बहुत धन्यवाद
+__label__general शुक्रिया
+__label__general अलविदा
+__label__general फिर मिलेंगे
+__label__general సెలవు
+__label__general నమస్తే
+__label__general నమస్కారం
+__label__general ధన్యవాదాలు
+__label__general ధన్యవాదం
+__label__general వందనం
+__label__general వందనాలు
+__label__general క్షమించండి
+__label__general సరే
+__label__general మంచిది
+__label__general how are you
+__label__general how are you today
+__label__general how are you doing
+__label__general how do you do
+__label__general how is it going
+__label__general are you well
+__label__general are you fine
+__label__general are you okay
+__label__general who are you
+__label__general what is your name
+__label__general tell me your name
+__label__general what should I call you
+__label__general are you a robot
+__label__general are you human
+__label__general are you an AI
+__label__general do you know me
+__label__general do you remember me
+__label__general have we talked before
+__label__general nice to meet you
+__label__general glad to meet you
+__label__general pleased to meet you
+__label__general tell me a joke
+__label__general say something funny
+__label__general sing a song
+__label__general sing me a song
+__label__general tell me a story
+__label__general narrate a story
+__label__general what time is it
+__label__general what is the time
+__label__general what day is it today
+__label__general what is today's date
+__label__general what is the date
+__label__general what is the weather
+__label__general is it raining
+__label__general is it sunny
+__label__general how is the weather
+__label__general cool
+__label__general nice
+__label__general great
+__label__general awesome
+__label__general fantastic
+__label__general wonderful
+__label__general amazing
+__label__general super
+__label__general not really
+__label__general not sure
+__label__general maybe later
+__label__general maybe not
+__label__general perhaps
+__label__general i don't know
+__label__general i am not sure
+__label__general help me
+__label__general help please
+__label__general can you help
+__label__general start over
+__label__general reset please
+__label__general clear it
+__label__general clear everything
+__label__general go on
+__label__general continue please
+__label__general keep going
+__label__general okay
+__label__general ok
+__label__general yes
+__label__general no
+__label__general no thanks
+__label__general sure
+__label__general fine
+__label__general alright
+__label__general got it
+__label__general understood
+__label__general how do I get started
+__label__general what can you do
+__label__general show me what you can do
+__label__general give me an example
+__label__general show me
+__label__general demonstrate
+__label__general what is next
+__label__general are you there
+__label__general are you listening
+__label__general did you hear me
+__label__general can you hear me
+__label__general hello are you there
+__label__general are you awake
+__label__general good boy
+__label__general good job
+__label__general well done
+__label__general excellent
+__label__general perfect
+__label__general మీరు ఎవరు
+__label__general మీ పేరు ఏమిటి
+__label__general తుమి ఎవరు
+__label__general మీరు మంచిగా ఉన్నారా
+__label__general మీరు రోబోనా
+__label__general మీరు నన్ను గుర్తుపడతారా
+__label__general సెలవు తీసుకుంటాను
+__label__general కుశలంగా ఉన్నారా
+__label__general ఏమి చేస్తున్నారు
+__label__general గుడ్ మార్నింగ్
+__label__general గుడ్ నైట్
+__label__general ఎలా ఉన్నారు
+__label__general బాగానే ఉన్నాను
+__label__general ఏమి తెలుసు
+__label__general మీకు తెలుసా
+__label__general एक कहानी सुनाओ
+__label__general एक गाना गाओ
+__label__general समय क्या है
+__label__general आज कौन सा दिन है
+__label__general मौसम कैसा है
+__label__general कैसे हो
+__label__general क्या हाल है
+__label__general आप कौन हैं
+__label__general आपका नाम क्या है
+__label__general आप रोबोट हो
+__label__general जोक सुनाओ
+__label__general कुछ मज़ेदार बताओ
+__label__general शुभ प्रभात
+__label__general शुभ रात्रि
+__label__general अच्छा किया
+__label__general शाबाश
+__label__general बहुत बढ़िया
+__label__general आप कैसे हैं
+__label__general ठीक हूँ
+__label__general क्षमा करें
+__label__general कोई बात नहीं
+__label__general theek hai
+__label__general kaisa hai
+__label__general kaise ho
+__label__general kya haal hai
+__label__general aap kaun ho
+__label__general aap ka naam kya hai
+__label__general shubh prabhat
+__label__general shubh ratri
+__label__general accha kiya
+__label__general shabaash
+__label__general bahut badhiya
+__label__general kuch bhi bolo
+__label__general kuch bhi karo
+__label__general kuch bhi karo yaar
+__label__general kya baat hai
+__label__general lets play a game
+__label__general can we chat
+__label__general talk to me
+__label__general say something interesting
+__label__general never mind
+__label__general forget it
+__label__general its fine
+__label__general no worries
+__label__general no problem
+__label__general my bad
+__label__general sorry
+__label__general excuse me
+__label__general pardon me
+__label__general listen to me
+__label__general are you smart
+__label__general how old are you
+__label__general do you have a family
+__label__general where do you live
+__label__general do you sleep
+__label__general do you eat
+__label__general are you tired
+__label__general how do you feel
+__label__general are you happy
+__label__general are you sad
+__label__general ha ha ha
+__label__general hmm okay
+__label__general oh really
+__label__general is that so
+__label__general wow
+__label__general no way
+__label__general seriously
+__label__general are you joking
+__label__general are you serious
+__label__general random question
+__label__general random thought
+__label__general just curious
+__label__general just asking
+__label__general lets try again
+__label__general give me a moment
+__label__general wait a second
+__label__general hold on
+__label__general one moment please
+__label__general pause please
+__label__general skip this
+__label__general skip please
+__label__general next question
+__label__general next please
+__label__general previous
+__label__general back
+__label__general go back
+__label__general home
+__label__general menu
+__label__general open menu
+__label__general close menu
+__label__general exit
+__label__general quit
+__label__general log out
+__label__general end session
+__label__general how much time do we have
+__label__general is there a break
+__label__general lunch time
+__label__general recess
+
+__label__meta repeat that
+__label__meta please repeat that
+__label__meta could you repeat
+__label__meta can you repeat that
+__label__meta can you repeat please
+__label__meta say it again
+__label__meta say that again
+__label__meta please say it again
+__label__meta one more time
+__label__meta once more
+__label__meta again please
+__label__meta slower
+__label__meta go slower
+__label__meta slower please
+__label__meta slowly
+__label__meta speak slowly
+__label__meta please speak slowly
+__label__meta much slower
+__label__meta a bit slower
+__label__meta louder
+__label__meta louder please
+__label__meta speak louder
+__label__meta bit louder
+__label__meta softer
+__label__meta lower the volume
+__label__meta increase the volume
+__label__meta raise the volume
+__label__meta turn up the volume
+__label__meta turn down the volume
+__label__meta mute please
+__label__meta unmute please
+__label__meta pause please
+__label__meta stop for a second
+__label__meta stop speaking
+__label__meta stop talking
+__label__meta enough
+__label__meta stop
+__label__meta continue speaking
+__label__meta keep talking
+__label__meta in telugu
+__label__meta in hindi
+__label__meta in english
+__label__meta in telugu please
+__label__meta in hindi please
+__label__meta in english please
+__label__meta please in telugu
+__label__meta please in hindi
+__label__meta please in english
+__label__meta translate to telugu
+__label__meta translate to hindi
+__label__meta translate to english
+__label__meta switch to telugu
+__label__meta switch to hindi
+__label__meta switch to english
+__label__meta change language to telugu
+__label__meta change language to hindi
+__label__meta change language to english
+__label__meta could you translate that
+__label__meta translate this
+__label__meta say this in telugu
+__label__meta say this in hindi
+__label__meta say this in english
+__label__meta explain in telugu
+__label__meta explain in hindi
+__label__meta explain in english
+__label__meta simpler please
+__label__meta simpler words
+__label__meta easier words
+__label__meta use simpler language
+__label__meta say it in simpler words
+__label__meta say it in easy words
+__label__meta shorter please
+__label__meta make it shorter
+__label__meta briefer
+__label__meta in brief
+__label__meta summarize that
+__label__meta summarize please
+__label__meta shorter summary
+__label__meta longer explanation
+__label__meta more detail
+__label__meta more details
+__label__meta explain more
+__label__meta elaborate please
+__label__meta expand on that
+__label__meta go deeper
+__label__meta a little louder
+__label__meta a little slower
+__label__meta malli cheppu
+__label__meta malli cheppandi
+__label__meta malli okasari cheppandi
+__label__meta memmaga cheppu
+__label__meta memaga cheppandi
+__label__meta gattiga cheppandi
+__label__meta madi cheppandi
+__label__meta telugu lo cheppu
+__label__meta telugu lo cheppandi
+__label__meta english lo cheppandi
+__label__meta hindi lo cheppandi
+__label__meta translate cheyandi
+__label__meta phir bolo
+__label__meta phir se bolo
+__label__meta phir se kaho
+__label__meta ek baar phir bolo
+__label__meta dhire bolo
+__label__meta jor se bolo
+__label__meta zor se bolo
+__label__meta thoda dhire bolo
+__label__meta thoda tez bolo
+__label__meta hindi mein bolo
+__label__meta english mein bolo
+__label__meta telugu mein bolo
+__label__meta rok do
+__label__meta ek pal ruko
+__label__meta thoda ruk jao
+__label__meta chalte raho
+__label__meta bolte raho
+__label__meta translate karo
+__label__meta translate karke bolo
+__label__meta మళ్ళీ చెప్పు
+__label__meta మళ్ళీ చెప్పండి
+__label__meta ఇంకోసారి చెప్పండి
+__label__meta మెల్లగా చెప్పు
+__label__meta మెల్లగా చెప్పండి
+__label__meta గట్టిగా చెప్పండి
+__label__meta గట్టిగా మాట్లాడండి
+__label__meta ఆపండి
+__label__meta ఆగండి
+__label__meta ఒక క్షణం ఆగండి
+__label__meta తెలుగులో చెప్పండి
+__label__meta హిందీలో చెప్పండి
+__label__meta ఇంగ్లీష్‌లో చెప్పండి
+__label__meta సులభంగా చెప్పండి
+__label__meta సంక్షిప్తంగా చెప్పండి
+__label__meta ఎక్కువ వివరణ ఇవ్వండి
+__label__meta మరింత వివరంగా చెప్పండి
+__label__meta फिर से कहो
+__label__meta फिर से बोलो
+__label__meta धीरे बोलो
+__label__meta ज़ोर से बोलो
+__label__meta रुक जाओ
+__label__meta रुक जाइए
+__label__meta तेज़ बोलो
+__label__meta तेज़ बोलिए
+__label__meta हिंदी में बोलो
+__label__meta तेलुगु में बोलो
+__label__meta अंग्रेज़ी में बोलो
+__label__meta आवाज़ बढ़ाओ
+__label__meta आवाज़ कम करो
+__label__meta सारांश दो
+__label__meta छोटा करो
+__label__meta विस्तार से बताओ
+__label__meta आसान भाषा में बताओ
+__label__meta serial mein bolo
+__label__meta and repeat
+__label__meta once again please
+__label__meta try again
+__label__meta speak again please
+__label__meta rewind
+__label__meta rewind that
+
+__label__textbook what is photosynthesis
+__label__textbook explain photosynthesis
+__label__textbook define photosynthesis
+__label__textbook meaning of photosynthesis
+__label__textbook photosynthesis definition
+__label__textbook photosynthesis process
+__label__textbook photosynthesis process step by step
+__label__textbook process of photosynthesis in plants
+__label__textbook how do plants make food
+__label__textbook how do plants make food from sunlight
+__label__textbook how do plants prepare food
+__label__textbook how do plants get their food
+__label__textbook where does the food of plants come from
+__label__textbook where do plants make food
+__label__textbook what are the raw materials for photosynthesis
+__label__textbook what materials are needed for photosynthesis
+__label__textbook requirements of photosynthesis
+__label__textbook where does photosynthesis take place
+__label__textbook where does photosynthesis happen
+__label__textbook location of photosynthesis
+__label__textbook site of photosynthesis
+__label__textbook what is chlorophyll
+__label__textbook define chlorophyll
+__label__textbook role of chlorophyll in photosynthesis
+__label__textbook function of chlorophyll
+__label__textbook why is chlorophyll green
+__label__textbook why do leaves look green
+__label__textbook why do plants appear green
+__label__textbook what is the equation of photosynthesis
+__label__textbook chemical equation of photosynthesis
+__label__textbook word equation of photosynthesis
+__label__textbook balanced equation of photosynthesis
+__label__textbook difference between chloroplast and chlorophyll
+__label__textbook compare chloroplast and chlorophyll
+__label__textbook chloroplast structure
+__label__textbook structure of chloroplast in plants
+__label__textbook parts of a chloroplast
+__label__textbook function of stomata
+__label__textbook role of stomata in leaves
+__label__textbook role of stomata in photosynthesis
+__label__textbook what are stomata
+__label__textbook define stomata
+__label__textbook where are stomata located
+__label__textbook what factors affect photosynthesis
+__label__textbook factors affecting rate of photosynthesis
+__label__textbook effect of light intensity on photosynthesis
+__label__textbook effect of temperature on photosynthesis
+__label__textbook effect of carbon dioxide on photosynthesis
+__label__textbook effect of water on photosynthesis
+__label__textbook effect of oxygen on photosynthesis
+__label__textbook explain the light dependent reactions
+__label__textbook explain the light independent reactions
+__label__textbook explain the Calvin cycle
+__label__textbook what happens in the Calvin cycle
+__label__textbook where does the Calvin cycle occur
+__label__textbook difference between autotrophs and heterotrophs
+__label__textbook compare autotrophs and heterotrophs
+__label__textbook examples of autotrophs
+__label__textbook examples of heterotrophs
+__label__textbook why is photosynthesis important
+__label__textbook importance of photosynthesis
+__label__textbook significance of photosynthesis
+__label__textbook photosynthesis and life on Earth
+__label__textbook how do plants store glucose
+__label__textbook how is starch formed in plants
+__label__textbook what is starch in plants
+__label__textbook oxygen released during photosynthesis comes from
+__label__textbook where does the oxygen in photosynthesis come from
+__label__textbook location of chloroplast in plant cells
+__label__textbook role of xylem in transporting water
+__label__textbook function of xylem
+__label__textbook function of phloem
+__label__textbook explain chapter photosynthesis
+__label__textbook summary of chapter photosynthesis
+__label__textbook lesson on photosynthesis
+__label__textbook page about chlorophyll
+__label__textbook which page has the photosynthesis diagram
+__label__textbook photosynthesis chapter revision
+__label__textbook in the textbook how does photosynthesis work
+__label__textbook according to the textbook what is chlorophyll
+__label__textbook from the textbook explain the Calvin cycle
+__label__textbook textbook definition of photosynthesis
+__label__textbook photosynthesis definition class 7
+__label__textbook photosynthesis meaning in simple words
+__label__textbook simple explanation of photosynthesis
+__label__textbook Joseph Priestley experiment on plants
+__label__textbook Ingenhousz experiment photosynthesis
+__label__textbook Calvin cycle discoverer
+__label__textbook Melvin Calvin experiment
+__label__textbook history of photosynthesis discovery
+__label__textbook difference between C3 and C4 plants
+__label__textbook what are C4 plants
+__label__textbook what are C3 plants
+__label__textbook examples of C4 plants
+__label__textbook CAM plants examples
+__label__textbook what is CAM photosynthesis
+__label__textbook photosynthesis in desert plants
+__label__textbook photosynthesis in aquatic plants
+__label__textbook photosynthesis in water plants
+__label__textbook link between photosynthesis and transpiration
+__label__textbook link between photosynthesis and respiration
+__label__textbook difference between respiration and photosynthesis
+__label__textbook is photosynthesis reverse of respiration
+__label__textbook role of water in photosynthesis
+__label__textbook role of sunlight in photosynthesis
+__label__textbook role of carbon dioxide in photosynthesis
+__label__textbook what color of light is best for photosynthesis
+__label__textbook which wavelength of light drives photosynthesis
+__label__textbook prakash sanshleshan kya hai
+__label__textbook prakash sanshleshan ki paribhasha
+__label__textbook prakash sanshleshan ki kriya samjhaiye
+__label__textbook prakash sanshleshan ke charan
+__label__textbook prakash sanshleshan ke liye kya chahiye
+__label__textbook prakash sanshleshan ke chief karak
+__label__textbook paudhon me prakash sanshleshan kaise hota hai
+__label__textbook paudhe apna bhojan kaise banate hain
+__label__textbook chlorophyll ka kya kaam hai
+__label__textbook chlorophyll kya hai
+__label__textbook stomata kya hote hain
+__label__textbook stomata kya karte hain
+__label__textbook C3 aur C4 paudhon mein antar
+__label__textbook C4 paudhe kaun se hain
+__label__textbook Calvin cycle kya hai
+__label__textbook Priestley ka prayog
+__label__textbook Ingenhousz ka prayog
+__label__textbook प्रकाश संश्लेषण क्या है
+__label__textbook प्रकाश संश्लेषण की परिभाषा
+__label__textbook प्रकाश संश्लेषण की क्रिया समझाइए
+__label__textbook प्रकाश संश्लेषण के चरण
+__label__textbook प्रकाश संश्लेषण के लिए क्या चाहिए
+__label__textbook प्रकाश संश्लेषण के मुख्य कारक
+__label__textbook पौधों में प्रकाश संश्लेषण कैसे होता है
+__label__textbook पौधे अपना भोजन कैसे बनाते हैं
+__label__textbook क्लोरोफिल का क्या काम है
+__label__textbook क्लोरोफिल क्या है
+__label__textbook स्टोमाटा क्या हैं
+__label__textbook स्टोमाटा क्या करते हैं
+__label__textbook C3 और C4 पौधों में अंतर
+__label__textbook C4 पौधे कौन से हैं
+__label__textbook कैल्विन चक्र क्या है
+__label__textbook प्रीस्टली का प्रयोग
+__label__textbook इंगेनहौस का प्रयोग
+__label__textbook पाठ प्रकाश संश्लेषण
+__label__textbook अध्याय प्रकाश संश्लेषण
+__label__textbook कक्षा 7 विज्ञान पाठ प्रकाश संश्लेषण
+__label__textbook किरणజన్య సంయోగక్రియ అంటే ఏమిటి
+__label__textbook కిరణజన్య సంయోగక్రియ నిర్వచనం
+__label__textbook కిరణజన్య సంయోగక్రియ ఎలా జరుగుతుంది
+__label__textbook కిరణజన్య సంయోగక్రియ దశలు
+__label__textbook కిరణజన్య సంయోగక్రియకు ఏమి కావాలి
+__label__textbook కిరణజన్య సంయోగక్రియ ప్రధాన కారకాలు
+__label__textbook క్లోరోఫిల్ పాత్ర ఏమిటి
+__label__textbook క్లోరోఫిల్ యొక్క పని
+__label__textbook క్లోరోఫిల్ అంటే ఏమిటి
+__label__textbook స్టోమాటా అంటే ఏమిటి
+__label__textbook స్టోమాటా పని ఏమిటి
+__label__textbook కాల్విన్ చక్రం గురించి చెప్పండి
+__label__textbook కాల్విన్ చక్రం అంటే ఏమిటి
+__label__textbook కిరణజన్య సంయోగక్రియలో నీటి పాత్ర
+__label__textbook కిరణజన్య సంయోగక్రియలో సూర్యరశ్మి పాత్ర
+__label__textbook C3 మరియు C4 మొక్కల మధ్య తేడా
+__label__textbook C4 మొక్కలు ఏవి
+__label__textbook బ్రహ్మజెముడు లో CAM ప్రక్రియ
+__label__textbook ప్రీస్ట్లీ ప్రయోగం
+__label__textbook ఇంగెన్‌హౌజ్ ప్రయోగం
+__label__textbook క్లోరోప్లాస్ట్ యొక్క నిర్మాణం
+__label__textbook క్లోరోప్లాస్ట్ యొక్క పని
+__label__textbook పాఠం కిరణజన్య సంయోగక్రియ
+__label__textbook అధ్యాయం కిరణజన్య సంయోగక్రియ
+__label__textbook 7వ తరగతి సైన్స్ పాఠం కిరణజన్య సంయోగక్రియ
+__label__textbook photosynthesis meelo enni dashalu unnayi
+__label__textbook stomata paatra emiti
+__label__textbook chlorophyll ela pani chestundi
+__label__textbook Calvin cycle gurinchi cheppandi
+__label__textbook chapter of photosynthesis explain simply
+__label__textbook light reactions vs dark reactions
+__label__textbook energy transformation in photosynthesis
+__label__textbook what is glucose used for in plants
+__label__textbook where in the leaf does photosynthesis happen
+__label__textbook do all plants perform photosynthesis
+__label__textbook plants that live without sunlight
+__label__textbook why do plants need sunlight
+__label__textbook role of sunlight for plants
+__label__textbook plant nutrition class 7
+__label__textbook autotrophic nutrition
+__label__textbook heterotrophic nutrition
+__label__textbook modes of nutrition in plants
+__label__textbook nutrition in plants chapter
+__label__textbook chapter nutrition in plants
+__label__textbook nutrition in animals chapter
+__label__textbook chapter nutrition in animals
+__label__textbook digestion in humans
+__label__textbook parts of the human digestive system
+__label__textbook function of stomach
+__label__textbook function of liver
+__label__textbook function of small intestine
+__label__textbook types of teeth in humans
+__label__textbook milk teeth and permanent teeth
+__label__textbook fibre to fabric chapter
+__label__textbook chapter fibre to fabric
+__label__textbook types of natural fibres
+__label__textbook types of synthetic fibres
+__label__textbook process of making yarn
+__label__textbook how is cotton fabric made
+__label__textbook how is silk fabric made
+__label__textbook heat chapter class 7
+__label__textbook difference between heat and temperature
+__label__textbook units of heat
+__label__textbook conduction convection radiation
+__label__textbook example of conduction
+__label__textbook example of convection
+__label__textbook example of radiation
+__label__textbook working of a thermometer
+__label__textbook clinical thermometer vs laboratory thermometer
+__label__textbook acids bases and salts chapter
+__label__textbook indicators for acids and bases
+__label__textbook neutralization reaction
+__label__textbook litmus paper test
+__label__textbook physical and chemical changes chapter
+__label__textbook example of physical change
+__label__textbook example of chemical change
+__label__textbook rusting of iron
+__label__textbook weather climate and adaptation
+__label__textbook difference between weather and climate
+__label__textbook adaptation in polar regions
+__label__textbook adaptation in tropical rainforests
+__label__textbook winds storms and cyclones chapter
+__label__textbook how are cyclones formed
+__label__textbook thunderstorm formation
+__label__textbook lightning safety measures
+__label__textbook soil chapter class 7
+__label__textbook types of soil
+__label__textbook clayey soil sandy soil loamy soil
+__label__textbook water crops for different soils
+__label__textbook respiration in organisms chapter
+__label__textbook difference between aerobic and anaerobic respiration
+__label__textbook breathing rate
+__label__textbook fermentation in yeast
+__label__textbook transportation in plants and animals chapter
+__label__textbook function of xylem and phloem
+__label__textbook human circulatory system
+__label__textbook function of the heart
+__label__textbook function of arteries and veins
+__label__textbook reproduction in plants chapter
+__label__textbook sexual and asexual reproduction
+__label__textbook vegetative propagation
+__label__textbook pollination and fertilization
+__label__textbook motion and time chapter
+__label__textbook speed formula
+__label__textbook types of motion
+__label__textbook uniform and non-uniform motion
+__label__textbook electric current and its effects
+__label__textbook heating effect of electric current
+__label__textbook magnetic effect of electric current
+__label__textbook electric fuse
+__label__textbook light chapter class 7
+__label__textbook reflection of light
+__label__textbook laws of reflection
+__label__textbook plane mirror image formation
+__label__textbook concave and convex mirror
+__label__textbook water a precious resource chapter
+__label__textbook water cycle
+__label__textbook groundwater and rainwater harvesting
+__label__textbook forests our lifeline chapter
+__label__textbook decomposers in forest
+__label__textbook food chain in a forest
+__label__textbook wastewater story chapter
+__label__textbook sewage treatment plant
+__label__textbook parts of the human respiratory system
+__label__textbook alveoli function
+__label__textbook diaphragm role in breathing
+__label__textbook exchange of gases in lungs
+__label__textbook photosynthesis in bacteria
+__label__textbook photosynthesis in algae
+__label__textbook chlorophyll molecule structure
+__label__textbook thylakoid membrane function
+__label__textbook stroma function
+__label__textbook ATP formation in photosynthesis
+__label__textbook NADPH role in photosynthesis
+__label__textbook proton gradient in thylakoid
+__label__textbook light saturation point
+__label__textbook compensation point
+__label__textbook photorespiration in plants
+__label__textbook mitochondria vs chloroplast
+__label__textbook chapter three explain please
+__label__textbook lesson 5 summary please
+__label__textbook page 43 of the textbook
+__label__textbook which page has the diagram of chloroplast
+__label__textbook in the science book explain photosynthesis
+__label__textbook science textbook definition of chlorophyll
+__label__textbook science chapter photosynthesis
+__label__textbook grade 7 photosynthesis chapter
+__label__textbook seventh class science photosynthesis
+__label__textbook गणित का पाठ अनुपात
+__label__textbook गणित पाठ भिन्न
+__label__textbook गणित का पाठ प्रतिशत
+__label__textbook गणित पाठ पूर्णांक
+__label__textbook गणित पाठ बीजगणित
+__label__textbook भूगोल का पाठ भारत
+__label__textbook भूगोल पाठ मानसून
+__label__textbook भूगोल पाठ पर्वत
+__label__textbook भूगोल पाठ नदियाँ
+__label__textbook इतिहास का पाठ अशोक
+__label__textbook इतिहास पाठ मुगल
+__label__textbook इतिहास पाठ स्वतंत्रता संग्राम
+__label__textbook हिंदी व्याकरण पाठ संज्ञा
+__label__textbook हिंदी व्याकरण सर्वनाम
+__label__textbook english lesson on nouns
+__label__textbook english lesson on verbs
+__label__textbook english lesson on tenses
+__label__textbook maths chapter fractions
+__label__textbook maths chapter decimals
+__label__textbook maths chapter integers
+__label__textbook maths chapter algebra
+__label__textbook maths chapter percentage
+__label__textbook chapter on ratios in math
+__label__textbook chapter on integers class 7
+__label__textbook geography chapter monsoon
+__label__textbook geography chapter climate of India
+__label__textbook history chapter Mughal Empire
+__label__textbook history chapter Ashoka
+__label__textbook history chapter Indian freedom struggle
+__label__textbook civics chapter constitution
+__label__textbook civics chapter parliament of India
+__label__textbook civics chapter democracy
+__label__textbook chapter states of matter physics
+__label__textbook chapter atoms and molecules
+__label__textbook chapter periodic table
+__label__textbook chapter Newton's laws of motion
+__label__textbook chapter work energy and power
+__label__textbook chapter sound and its properties
+__label__textbook chapter reflection of light
+__label__textbook chapter human eye
+__label__textbook chapter cell structure
+__label__textbook chapter nervous system
+__label__textbook chapter reproductive system
+__label__textbook chapter ecosystem
+__label__textbook chapter biodiversity
+__label__textbook chapter pollution and control
+__label__textbook chapter our environment
+__label__textbook chapter chemical reactions
+__label__textbook chapter metals and non metals
+__label__textbook chapter carbon and its compounds
+__label__textbook chapter electric charge
+__label__textbook chapter magnetism
+__label__textbook chapter simple machines
+__label__textbook chapter friction
+__label__textbook chapter kinetic and potential energy
+__label__textbook chapter renewable energy sources
+__label__textbook chapter natural resources
+__label__textbook chapter waves and their properties
+__label__textbook chapter gravity and gravitation
+__label__textbook explain from the textbook the topic of gravity
+__label__textbook from the science book chapter magnetism
+__label__textbook according to the maths textbook what is a fraction
+__label__textbook define a decimal from the maths chapter
+__label__textbook define ratio from the maths textbook
+__label__textbook define integer from the maths textbook
+__label__textbook define proportion from the maths textbook
+__label__textbook define algebra from the textbook
+__label__textbook explain the chapter states of matter
+__label__textbook explain the chapter atoms and molecules
+__label__textbook explain the chapter chemical bonding
+__label__textbook explain the chapter cell structure and function
+__label__textbook explain the chapter transportation in animals
+__label__textbook explain the chapter reproduction in animals
+__label__textbook chapter summary chemistry class 7
+__label__textbook chapter summary physics class 7
+__label__textbook chapter summary biology class 7
+__label__textbook chapter summary geography class 7
+__label__textbook chapter summary history class 7
+__label__textbook page number for photosynthesis chapter
+__label__textbook page number for chloroplast diagram
+__label__textbook page reference for stomata diagram
+__label__textbook page reference for Calvin cycle
+__label__textbook page reference for autotrophs section
+__label__textbook page reference for Priestley experiment
+__label__textbook गणित के पाठ में भिन्न क्या है
+__label__textbook गणित की किताब में अनुपात कैसे समझाया गया है
+__label__textbook विज्ञान की किताब के अनुसार क्लोरोफिल क्या है
+__label__textbook विज्ञान के पाठ के अनुसार प्रकाश संश्लेषण की परिभाषा
+__label__textbook इतिहास के पाठ में अशोक कौन थे
+__label__textbook भूगोल की किताब में भारत के मानसून का वर्णन
+__label__textbook నా పాఠంలో పిండి పదార్థాలు గురించి చెప్పండి
+__label__textbook నా పాఠంలో స్టోమాటా గురించి చెప్పండి
+__label__textbook నా పాఠంలో ఆక్సిజన్ గురించి చెప్పండి
+__label__textbook నా పాఠంలో నీటి ప్రాముఖ్యత ఏమిటి
+__label__textbook నా పాఠంలో సూర్యరశ్మి పాత్ర ఏమిటి
+__label__textbook నా పాఠంలో గ్లూకోజ్ ఎలా తయారవుతుంది
+__label__textbook నా పాఠంలో పిండి ఎలా ఏర్పడుతుంది
+__label__textbook నా పాఠంలో అటవీ గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో నదులు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో పర్వతాలు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో మౌర్య రాజవంశం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో మొగలాయి రాజవంశం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో అశోకుడు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో గణితం భిన్నాలు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో గణితం దశాంశాలు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో గణితం అనుపాతం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో గణితం సమీకరణాలు గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో గణితం శాతం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో సైన్స్ శబ్దం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో సైన్స్ కాంతి గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో సైన్స్ ఉష్ణం గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో సైన్స్ విద్యుత్ గురించి ఏమి ఉంది
+__label__textbook నా పాఠంలో సైన్స్ అయస్కాంతం గురించి ఏమి ఉంది
+__label__textbook lesson on friction physics
+__label__textbook lesson on gravity physics
+__label__textbook lesson on force physics
+__label__textbook lesson on motion physics
+__label__textbook lesson on sound physics
+__label__textbook lesson on light physics
+__label__textbook lesson on heat physics
+__label__textbook lesson on electricity physics
+__label__textbook lesson on magnetism physics
+__label__textbook lesson on atomic structure chemistry
+__label__textbook lesson on periodic table chemistry
+__label__textbook lesson on chemical bonding chemistry
+__label__textbook lesson on acids and bases chemistry
+__label__textbook lesson on chemical reactions chemistry
+__label__textbook lesson on organic chemistry basics
+__label__textbook lesson on cell biology
+__label__textbook lesson on human body systems biology
+__label__textbook lesson on plant biology
+__label__textbook lesson on animal biology
+__label__textbook lesson on ecosystem biology
+__label__textbook lesson on genetics biology
+__label__textbook lesson on evolution biology
+__label__textbook explain the diagram on page 45 of the science book
+__label__textbook explain the diagram on page 47 of the science book
+__label__textbook explain the diagram in the photosynthesis chapter
+__label__textbook explain the flowchart in the Calvin cycle section
+__label__textbook explain the graph of photosynthesis vs light intensity
+__label__textbook explain the graph of photosynthesis vs temperature
+__label__textbook explain the graph of photosynthesis vs CO2 concentration
+__label__textbook practice questions for photosynthesis chapter
+__label__textbook exercise questions for photosynthesis chapter
+__label__textbook fill in the blanks for photosynthesis chapter
+__label__textbook true or false for photosynthesis chapter
+__label__textbook match the following for photosynthesis chapter
+__label__textbook worksheet questions photosynthesis
+__label__textbook multiple choice questions photosynthesis
+__label__textbook short answer questions photosynthesis
+__label__textbook long answer questions photosynthesis
+__label__textbook homework questions photosynthesis chapter
+__label__textbook important questions for exam photosynthesis
+__label__textbook expected questions for board exam photosynthesis
+__label__general say hi to me
+__label__general say something nice
+__label__general say something in telugu
+__label__general say something in hindi
+__label__general are we friends
+__label__general lets be friends
+__label__general how do you like teaching
+__label__general do you like children
+__label__general do you like students
+__label__general how do you learn
+__label__general tell me about yourself
+__label__general what is your favorite subject
+__label__general are you my teacher
+__label__general who made you
+__label__general who created you
+__label__general when were you made
+__label__general why were you made
+__label__general do you have friends
+__label__general do you get bored
+__label__general do you enjoy this
+__label__general how is your day
+__label__general did you have breakfast
+__label__general have you eaten
+__label__general what did you have for lunch
+__label__general lets take a break
+__label__general break time
+__label__general playtime
+__label__general holiday time
+__label__general free period
+__label__general free time
+__label__general its recess
+__label__meta shorter please make it very short
+__label__meta shorter please more brief
+__label__meta longer please more detail
+__label__meta explain it slower
+__label__meta explain it faster
+__label__meta bit faster please
+__label__meta explain in english simpler
+__label__meta explain in telugu simpler
+__label__meta explain in hindi simpler
+__label__meta could you rephrase that
+__label__meta rephrase please
+__label__meta say it differently
+__label__meta paraphrase that
+__label__meta try saying it another way
+__label__meta please give a different example
+__label__meta another example please
+__label__meta another way to say that
+__label__meta with an example please
+__label__meta give an example please
+__label__meta give me an example again
+__label__meta how do you spell that
+__label__meta spell it please
+__label__meta spell it slowly
+__label__meta pronounce it again
+__label__meta pronounce it slowly
+__label__meta pronounce that word please
+__label__meta write it down
+__label__meta type it out
+__label__meta please repeat the last sentence
+__label__meta please repeat the last word
+__label__meta please repeat everything

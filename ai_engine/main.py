@@ -17,8 +17,10 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from ai_engine.api.routes import context as context_routes
+from ai_engine.api.routes import rag as rag_routes
 from ai_engine.config import get_settings
 from ai_engine.core.context_engine import get_engine
+from ai_engine.services.rag import get_rag_service
 
 log = logging.getLogger(__name__)
 
@@ -32,6 +34,17 @@ async def lifespan(app: FastAPI):
 
     engine = get_engine()
     await engine.start()
+
+    # Warm the RAG pipeline (embedder + vector store) so first turn doesn't
+    # eat the ONNX cold-start (README Phase 3.6 + Phase 5.6). Best-effort —
+    # a missing model file must not crash the pod; get_rag_service() will
+    # surface the failure lazily when the first request lands.
+    try:
+        service = get_rag_service()
+        await service.warmup()
+    except Exception:
+        log.exception("rag service warmup skipped (missing model?)")
+
     try:
         yield
     finally:
@@ -46,6 +59,7 @@ app = FastAPI(
 )
 
 app.include_router(context_routes.router)
+app.include_router(rag_routes.router)
 
 
 @app.get("/health", tags=["meta"])

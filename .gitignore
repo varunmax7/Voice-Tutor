@@ -31,6 +31,9 @@ ai_engine/models/
 *.ftz
 *.onnx
 
+# HF download cache (kept out of the tree; download_embedder re-fetches on demand)
+.hf_cache/
+
 # Local secrets / env
 .env
 .env.local

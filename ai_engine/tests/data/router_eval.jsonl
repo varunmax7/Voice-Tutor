@@ -1,0 +1,168 @@
+{"query": "hey", "label": "direct"}
+{"query": "hey there!", "label": "direct"}
+{"query": "hi teacher", "label": "direct"}
+{"query": "morning", "label": "direct"}
+{"query": "good evening ma'am", "label": "direct"}
+{"query": "namaste guru", "label": "direct"}
+{"query": "thanks a bunch", "label": "direct"}
+{"query": "many thanks", "label": "direct"}
+{"query": "cheerio", "label": "direct"}
+{"query": "catch you later", "label": "direct"}
+{"query": "howdy", "label": "direct"}
+{"query": "hows life", "label": "direct"}
+{"query": "whats up", "label": "direct"}
+{"query": "how have you been", "label": "direct"}
+{"query": "do you remember our last chat", "label": "direct"}
+{"query": "am I your student", "label": "direct"}
+{"query": "who built you", "label": "direct"}
+{"query": "sing me something", "label": "direct"}
+{"query": "crack a joke please", "label": "direct"}
+{"query": "know any riddles", "label": "direct"}
+{"query": "any good stories", "label": "direct"}
+{"query": "whats the time now", "label": "direct"}
+{"query": "todays date please", "label": "direct"}
+{"query": "any nice weather today", "label": "direct"}
+{"query": "not sure I get it", "label": "direct"}
+{"query": "i have no idea", "label": "direct"}
+{"query": "gimme a moment", "label": "direct"}
+{"query": "wait a bit", "label": "direct"}
+{"query": "hold up", "label": "direct"}
+{"query": "next one please", "label": "direct"}
+{"query": "skip that one", "label": "direct"}
+{"query": "back to menu", "label": "direct"}
+{"query": "close this menu", "label": "direct"}
+{"query": "quit now", "label": "direct"}
+{"query": "end this session", "label": "direct"}
+{"query": "ఎలా ఉన్నారు", "label": "direct"}
+{"query": "ధన్యవాదాలు మిత్రమా", "label": "direct"}
+{"query": "కొంచెం ఆగండి", "label": "direct"}
+{"query": "మీ పేరు ఏమిటి", "label": "direct"}
+{"query": "గుడ్ నైట్", "label": "direct"}
+{"query": "आप कैसे हो", "label": "direct"}
+{"query": "बहुत बहुत धन्यवाद", "label": "direct"}
+{"query": "मुझे नहीं पता", "label": "direct"}
+{"query": "थोड़ा रुक जाओ", "label": "direct"}
+{"query": "आप कौन हैं", "label": "direct"}
+{"query": "kaisa hai bhai", "label": "direct"}
+{"query": "koi baat nahi", "label": "direct"}
+{"query": "kya haal chaal hain", "label": "direct"}
+{"query": "shukriya bhaiya", "label": "direct"}
+{"query": "namaste dost", "label": "direct"}
+
+{"query": "louder please", "label": "direct"}
+{"query": "please repeat that once more", "label": "direct"}
+{"query": "say the last part again", "label": "direct"}
+{"query": "speak slowly please", "label": "direct"}
+{"query": "a bit slower please", "label": "direct"}
+{"query": "increase the volume", "label": "direct"}
+{"query": "turn down the sound", "label": "direct"}
+{"query": "mute yourself", "label": "direct"}
+{"query": "stop talking for a sec", "label": "direct"}
+{"query": "pause here", "label": "direct"}
+{"query": "in telugu now please", "label": "direct"}
+{"query": "please switch to hindi", "label": "direct"}
+{"query": "in english language please", "label": "direct"}
+{"query": "translate to telugu please", "label": "direct"}
+{"query": "translate the last sentence", "label": "direct"}
+{"query": "make it simpler please", "label": "direct"}
+{"query": "give me a shorter answer", "label": "direct"}
+{"query": "briefer answer please", "label": "direct"}
+{"query": "in easy words please", "label": "direct"}
+{"query": "elaborate a bit more", "label": "direct"}
+{"query": "explain in more detail", "label": "direct"}
+{"query": "rephrase it please", "label": "direct"}
+{"query": "give another example", "label": "direct"}
+{"query": "spell that word please", "label": "direct"}
+{"query": "pronounce it slowly", "label": "direct"}
+{"query": "మెల్లగా చెప్పు", "label": "direct"}
+{"query": "గట్టిగా చెప్పు", "label": "direct"}
+{"query": "మళ్ళీ చెప్పండి ఒకసారి", "label": "direct"}
+{"query": "తెలుగులోనే చెప్పండి", "label": "direct"}
+{"query": "సులభంగా చెప్పండి", "label": "direct"}
+{"query": "फिर से बोलिए", "label": "direct"}
+{"query": "धीरे से बोलो", "label": "direct"}
+{"query": "आवाज़ बढ़ाओ", "label": "direct"}
+{"query": "छोटा जवाब दो", "label": "direct"}
+{"query": "phir se bolo yaar", "label": "direct"}
+{"query": "dhire bolo bhai", "label": "direct"}
+{"query": "malli cheppandi guru", "label": "direct"}
+{"query": "telugu lo cheppandi", "label": "direct"}
+{"query": "hindi mein bataao", "label": "direct"}
+
+{"query": "explain photosynthesis in short", "label": "rag"}
+{"query": "define chlorophyll simply", "label": "rag"}
+{"query": "how do leaves prepare food", "label": "rag"}
+{"query": "what makes leaves green", "label": "rag"}
+{"query": "role of sunlight in plants making food", "label": "rag"}
+{"query": "give the chemical equation of photosynthesis", "label": "rag"}
+{"query": "list the raw materials of photosynthesis", "label": "rag"}
+{"query": "why do plants need water for photosynthesis", "label": "rag"}
+{"query": "where in the leaf does photosynthesis happen", "label": "rag"}
+{"query": "which organelle carries out photosynthesis", "label": "rag"}
+{"query": "compare light and dark reactions", "label": "rag"}
+{"query": "describe the Calvin cycle briefly", "label": "rag"}
+{"query": "who discovered the Calvin cycle", "label": "rag"}
+{"query": "who was Priestley and what did he show", "label": "rag"}
+{"query": "who was Ingenhousz and what did he prove", "label": "rag"}
+{"query": "why are C4 plants special", "label": "rag"}
+{"query": "how does a CAM plant handle photosynthesis", "label": "rag"}
+{"query": "how do aquatic plants photosynthesize", "label": "rag"}
+{"query": "relation between photosynthesis and respiration", "label": "rag"}
+{"query": "does photosynthesis release carbon dioxide", "label": "rag"}
+{"query": "does photosynthesis release oxygen", "label": "rag"}
+{"query": "how much oxygen does a plant produce", "label": "rag"}
+{"query": "which color of light plants absorb most", "label": "rag"}
+{"query": "which color of light plants reflect", "label": "rag"}
+{"query": "role of guard cells in leaves", "label": "rag"}
+{"query": "how does temperature affect photosynthesis rate", "label": "rag"}
+{"query": "how does CO2 concentration affect photosynthesis rate", "label": "rag"}
+{"query": "explain chapter photosynthesis of grade 7", "label": "rag"}
+{"query": "summary of the photosynthesis chapter", "label": "rag"}
+{"query": "on which page is the chloroplast diagram", "label": "rag"}
+{"query": "in the science book explain photosynthesis", "label": "rag"}
+{"query": "textbook definition of glucose", "label": "rag"}
+{"query": "textbook definition of starch", "label": "rag"}
+{"query": "difference between glucose and starch", "label": "rag"}
+{"query": "how plants convert light energy", "label": "rag"}
+{"query": "what does the science textbook say about xylem", "label": "rag"}
+{"query": "what does the maths chapter say about fractions", "label": "rag"}
+{"query": "chapter on integers in maths class 7", "label": "rag"}
+{"query": "geography chapter about monsoon of India", "label": "rag"}
+{"query": "history chapter about Ashoka", "label": "rag"}
+{"query": "civics chapter about parliament of India", "label": "rag"}
+{"query": "physics chapter about friction", "label": "rag"}
+{"query": "chemistry chapter about acids and bases", "label": "rag"}
+{"query": "biology chapter about cell structure", "label": "rag"}
+{"query": "explain thermometer types from the chapter", "label": "rag"}
+{"query": "explain reflection of light from the chapter", "label": "rag"}
+{"query": "explain the digestive system chapter", "label": "rag"}
+{"query": "explain the respiratory system chapter", "label": "rag"}
+{"query": "पाठ प्रकाश संश्लेषण को समझाइए", "label": "rag"}
+{"query": "अध्याय पौधों में पोषण समझाइए", "label": "rag"}
+{"query": "क्लोरोफिल की परिभाषा दीजिए", "label": "rag"}
+{"query": "प्रकाश संश्लेषण के लिए क्या चाहिए", "label": "rag"}
+{"query": "C3 और C4 पौधों में अंतर बताइए", "label": "rag"}
+{"query": "प्रीस्टली के प्रयोग को समझाइए", "label": "rag"}
+{"query": "स्टोमाटा का कार्य समझाइए", "label": "rag"}
+{"query": "जाइलम और फ्लोएम में अंतर", "label": "rag"}
+{"query": "गणित पाठ भिन्नों को समझाइए", "label": "rag"}
+{"query": "किताब के अनुसार क्लोरोफिल क्या है", "label": "rag"}
+{"query": "పాఠంలో కిరణజన్య సంయోగక్రియ ఎలా జరుగుతుంది", "label": "rag"}
+{"query": "అధ్యాయంలో క్లోరోఫిల్ యొక్క పాత్ర ఏమిటి", "label": "rag"}
+{"query": "పాఠంలో స్టోమాటా గురించి చెప్పండి", "label": "rag"}
+{"query": "C3 మరియు C4 మొక్కల మధ్య తేడా వివరించండి", "label": "rag"}
+{"query": "కాల్విన్ చక్రం యొక్క దశలు వివరించండి", "label": "rag"}
+{"query": "పాఠంలో గ్లూకోజ్ ఎలా తయారవుతుంది", "label": "rag"}
+{"query": "నా పాఠంలో పిండి పదార్థాల గురించి ఏమి ఉంది", "label": "rag"}
+{"query": "7వ తరగతి సైన్స్ పాఠంలో ఆక్సిజన్ గురించి", "label": "rag"}
+{"query": "పాఠంలో సూర్యరశ్మి పాత్ర ఏమిటి", "label": "rag"}
+{"query": "పాఠంలో నీటి పాత్ర ఏమిటి", "label": "rag"}
+{"query": "photosynthesis meelo enni step lu unnayi", "label": "rag"}
+{"query": "chapter photosynthesis gurinchi cheppandi", "label": "rag"}
+{"query": "prakash sanshleshan me kya kya hota hai", "label": "rag"}
+{"query": "paudhon me pani ka kya kaam hai", "label": "rag"}
+{"query": "paudhon me stomata kaha hote hain", "label": "rag"}
+
+{"query": "ok", "label": "clarify"}
+{"query": "??", "label": "clarify"}
+{"query": "!", "label": "clarify"}

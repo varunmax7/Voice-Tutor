@@ -10,8 +10,9 @@ requires-python = ">=3.11,<3.13"
 readme = "README.md"
 license = { text = "Proprietary" }
 
-# Runtime deps for Phases 1–2. ML deps (onnxruntime, chromadb, fasttext,
-# tokenizers) will be added in later phases when their modules land.
+# Runtime deps. Note: onnxruntime, tokenizers, numpy come in via chromadb's
+# transitive closure; declared explicitly here so Phase 3 doesn't silently
+# depend on Chroma's dep tree staying that way.
 dependencies = [
     "fastapi>=0.110,<1.0",
     "uvicorn[standard]>=0.29,<1.0",
@@ -22,6 +23,12 @@ dependencies = [
     # Phase 5 — Chroma vector store (README §1.1). Kept off Pinecone's cloud
     # dep tree; offline profile only (README §0.6).
     "chromadb>=0.5,<2.0",
+    # Phase 3 — Embedder runtime. No `transformers` / `sentence-transformers`
+    # at runtime (README §0.6 + §6 anti-patterns). Load ONNX with onnxruntime,
+    # tokenize with the Rust `tokenizers` crate — both are ~10 MB.
+    "onnxruntime>=1.17,<2.0",
+    "tokenizers>=0.20,<1.0",
+    "numpy>=1.26,<3.0",
 ]
 
 [project.optional-dependencies]
@@ -31,6 +38,20 @@ dev = [
     "pytest-cov>=5.0,<6.0",
     "anyio>=4.3,<5.0",
     "ruff>=0.4,<1.0",
+]
+# Build-time only: fetch + quantize the E5 ONNX model. Never imported at
+# runtime, so the FastAPI process stays free of huggingface_hub / network deps.
+embed-build = [
+    "huggingface_hub>=0.24,<1.0",
+    # `onnx` is only needed by `onnxruntime.quantization` at build time.
+    # Runtime inference uses onnxruntime alone — no onnx pull-in.
+    "onnx>=1.16,<2.0",
+]
+# Router L2 supervised classifier. `fasttext-wheel` is used instead of the
+# upstream `fasttext` package because it ships prebuilt arm64 wheels — the
+# upstream sdist requires a compiler and fails on many dev laptops.
+router-l2 = [
+    "fasttext-wheel>=0.9.2,<1.0",
 ]
 
 [tool.setuptools.packages.find]
@@ -49,6 +70,14 @@ source = ["ai_engine"]
 omit = [
     "ai_engine/tests/*",
     "ai_engine/main.py",
+    # Dev-only CLIs — one-shot ingestion/download/inspection tools, not part
+    # of the request-path coverage bar. Executed manually, not by pytest.
+    "ai_engine/services/rag/ingest/build_index.py",
+    "ai_engine/services/rag/ingest/download_embedder.py",
+    "ai_engine/services/rag/router_cli.py",
+    # Singleton wiring — assembled once at process start; covered end-to-end
+    # by the live smoke against /api/v1/rag/resolve, not by unit tests.
+    "ai_engine/services/rag/__init__.py",
 ]
 
 [tool.coverage.report]
